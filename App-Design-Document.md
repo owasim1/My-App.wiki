@@ -26,7 +26,7 @@ An app for college students who are looking to buy items on campus from differen
 This app would be targeting college students, mostly, seniors and freshmen. The seniors will be using it to sell their items and the freshmen will be using it to buy the items from those seniors.
 
 #### Experience
-The users will open up the app. They will have to create an account where they are going to have to add their basic information, such as name, contact information, university name, and the dorm they're living in. They'll have the option to choose whether they want to provide their phone number, dorm room number or email address. For the buyers there will be a search bar to search for the items they are looking for. The search results will show if somebody on that university campus is selling that item or not. The sellers will be able to do different things like, take pictures of their items, write a description and either set a price or just negotiate later. 
+The users will open up the app and will have to create an account. There's going to be a profile page where they are going to have to add their basic information, such as name, university name, contact information, and the dorm they're living in. They'll have the option to choose whether they want to provide their phone number, dorm room number or email addresse. For the buyers there will be a search bar to search for the items they are looking for. The search results will show if somebody on that university campus is selling that item or not. The sellers will be able to do different things like, take pictures of their items, write a description or set a price. 
 
 [Back to top ^](#)
 
